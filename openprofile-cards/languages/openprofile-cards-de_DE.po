@@ -1,0 +1,185 @@
+msgid ""
+msgstr "Project-Id-Version: OpenProfile Cards 1.0.0\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d minutes"
+msgstr "%d Minuten"
+
+msgid "A public profile card that stays up to date."
+msgstr "Eine öffentliche Profilkarte, die sich automatisch aktualisiert."
+
+msgid "About the author"
+msgstr "Über den Autor"
+
+msgid "Add your first card"
+msgstr "Erste Karte einfügen"
+
+msgid "Allow WordPress to fetch public profiles and photos from this server."
+msgstr "WordPress darf öffentliche Profile und Bilder von diesem Server abrufen."
+
+msgid "Ask a site administrator to enable the connection under Settings → OpenProfile."
+msgstr "Die Website-Administration kann die Verbindung unter Einstellungen → OpenProfile aktivieren."
+
+msgid "Author box preview"
+msgstr "Vorschau der Autorenbox"
+
+msgid "Automatic author box"
+msgstr "Automatische Autorenbox"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Card design"
+msgstr "Kartendesign"
+
+msgid "Change profile"
+msgstr "Profil wechseln"
+
+msgid "Check for changes on the first visit after"
+msgstr "Beim ersten Seitenaufruf nach dieser Zeit auf Änderungen prüfen"
+
+msgid "City and country"
+msgstr "Stadt und Land"
+
+msgid "Cologne, Germany"
+msgstr "Köln, Deutschland"
+
+msgid "Connect"
+msgstr "Verknüpfen"
+
+msgid "Connect each author under Users → Profile. Posts with a manually inserted card keep their own layout."
+msgstr "Verknüpfe das jeweilige Profil unter Benutzer → Profil. Beiträge mit einer manuell eingefügten Karte behalten ihr eigenes Layout."
+
+msgid "Connect my author profile"
+msgstr "Mein Autorenprofil verknüpfen"
+
+msgid "Connect once. Keep the same author details across every post."
+msgstr "Einmal verknüpfen und die Autorenangaben in allen Beiträgen aktuell halten."
+
+msgid "Connect the post author under Users → Profile first."
+msgstr "Verknüpfe zuerst das Autorenprofil unter Benutzer → Profil."
+
+msgid "Connection"
+msgstr "Verbindung"
+
+msgid "Could not load the profile."
+msgstr "Das Profil konnte nicht geladen werden."
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Enable the connection in Settings → OpenProfile first."
+msgstr "Aktiviere zuerst die Verbindung unter Einstellungen → OpenProfile."
+
+msgid "Enter a public HTTPS server address without a path or port."
+msgstr "Gib eine öffentliche HTTPS-Adresse ohne Pfad oder Port ein."
+
+msgid "Enter a username, ID or profile URL. Saving connects the permanent ID. Clear the field to disconnect."
+msgstr "Gib einen Nutzernamen, eine ID oder einen Profillink ein. WordPress speichert die feste ID. Leere das Feld, um die Verknüpfung zu entfernen."
+
+msgid "I design digital products and write about the decisions behind them."
+msgstr "Ich gestalte digitale Produkte und schreibe darüber, wie sie entstehen."
+
+msgid "Local example with fictional details. No connection needed."
+msgstr "Lokales Beispiel mit fiktiven Daten. Funktioniert auch ohne Verbindung."
+
+msgid "Open settings"
+msgstr "Einstellungen öffnen"
+
+msgid "OpenProfile server"
+msgstr "OpenProfile-Server"
+
+msgid "Photo or initials"
+msgstr "Foto oder Initialen"
+
+msgid "Profile source"
+msgstr "Profilquelle"
+
+msgid "Public links (up to five)"
+msgstr "Öffentliche Links (bis zu fünf)"
+
+msgid "Public profile"
+msgstr "Öffentliches Profil"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Role and company or tagline"
+msgstr "Position und Unternehmen oder Slogan"
+
+msgid "Save contact"
+msgstr "Kontakt speichern"
+
+msgid "Save contact link (full public vCard)"
+msgstr "„Kontakt speichern“ (vollständige öffentliche vCard)"
+
+msgid "Save the connection, then insert the OpenProfile block in a post or page. Enter a username, ID or profile link and choose Connect."
+msgstr "Speichere die Verbindung und füge den OpenProfile-Block in einen Beitrag oder eine Seite ein. Gib einen Nutzernamen, eine ID oder einen Profillink ein und klicke auf „Verknüpfen“."
+
+msgid "Saving invalidates the card cache. If you also use a page cache, clear it separately."
+msgstr "Speichern leert den Kartencache. Falls du einen zusätzlichen Seitencache nutzt, leere ihn separat."
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Short bio"
+msgstr "Kurzbeschreibung"
+
+msgid "Show a box below single posts by connected authors."
+msgstr "Autorenbox unter Einzelbeiträgen mit verknüpftem Autorenprofil anzeigen."
+
+msgid "Show current public OpenProfile details in a block, a shortcode or an automatic author box."
+msgstr "Zeigt aktuelle öffentliche OpenProfile-Daten als Block, per Shortcode oder als automatische Autorenbox an."
+
+msgid "Test"
+msgstr "Testen"
+
+msgid "Test a public profile with the saved connection"
+msgstr "Öffentliches Profil mit der gespeicherten Verbindung testen"
+
+msgid "The author card will appear in a post with a connected author."
+msgstr "Die Autorenbox erscheint in Beiträgen mit verknüpftem Autorenprofil."
+
+msgid "The profile could not be refreshed. Please try again later."
+msgstr "Das Profil konnte nicht aktualisiert werden. Versuche es später erneut."
+
+msgid "The server did not return a matching OpenProfile. Check the configured server and profile."
+msgstr "Der Server hat kein passendes OpenProfile geliefert. Prüfe Serveradresse und Profil."
+
+msgid "The server receives the requested username or ID and your WordPress server’s IP address. Visitors load cards and images from your site."
+msgstr "Der Server erhält den angefragten Nutzernamen oder die ID und die IP-Adresse deines WordPress-Servers. Besucher laden Karten und Bilder über deine Website."
+
+msgid "This profile is unavailable. Check the address and whether it is public."
+msgstr "Dieses Profil ist nicht verfügbar. Prüfe die Adresse und ob das Profil veröffentlicht ist."
+
+msgid "Use a username, a profile ID or a profile URL on the configured server."
+msgstr "Gib einen Nutzernamen, eine Profil-ID oder eine Profil-URL des eingestellten Servers ein."
+
+msgid "Use openprofile.id or the HTTPS address of your own instance. Changing servers requires reconnecting existing cards."
+msgstr "Nutze openprofile.id oder die HTTPS-Adresse deiner eigenen Instanz. Nach einem Serverwechsel musst du die Karten neu verknüpfen."
+
+msgid "Use the post author"
+msgstr "Autorenprofil des Beitrags verwenden"
+
+msgid "Username, ID or profile URL"
+msgstr "Nutzername, ID oder Profillink"
+
+msgid "View profile"
+msgstr "Profil ansehen"
+
+msgid "View profile link"
+msgstr "Link „Profil ansehen“"
+
+msgid "You can also use a shortcode in the classic editor."
+msgstr "Im klassischen Editor kannst du auch einen Shortcode verwenden."
+
+msgid "You cannot edit this post."
+msgstr "Du darfst diesen Beitrag nicht bearbeiten."
+
+msgid "author"
+msgstr "Autor"
+
+msgid "contact"
+msgstr "Kontakt"
+
+msgid "team"
+msgstr "Team"

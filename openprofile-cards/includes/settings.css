@@ -1,0 +1,18 @@
+.opcs { max-width:1100px; }
+.opcs .opcs-intro { margin:6px 0 22px; color:#50575e; font-size:14px; }
+.opcs-grid { display:grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap:22px; align-items:start; }
+.opcs-grid section { padding:22px; background:white; border:1px solid #dcdcde; margin-bottom:18px; }
+.opcs-grid h2 { margin:0 0 16px; font-size:16px; }
+.opcs label { display:block; font-size:14px; }
+.opcs label[for] { font-weight:500; margin:16px 0 6px; }
+.opcs input[type="url"], .opcs input[type="text"] { width:100%; padding:4px 9px; font-family:monospace; }
+.opcs .description { font-size:13px; margin:6px 0 0; }
+.opcs-check { margin:13px 0 4px; }
+.opcs-check input { margin-right:6px; }
+.opcs .submit { margin:12px 0; padding:0; }
+.opcs .opcs-row { display:flex; gap:10px; }
+.opcs-aside section:first-child { background:#fafaf8; }
+#opcs-demo,#opcs-result:not(:empty) { margin-top:15px; }
+#opcs-result code, .opcs-aside code { font-size:12px; white-space:normal; overflow-wrap:anywhere; }
+.opcs-aside hr { margin:22px 0 14px; }
+@media (max-width:900px){.opcs-grid {grid-template-columns:1fr;} .opcs-grid section {padding:17px;} }

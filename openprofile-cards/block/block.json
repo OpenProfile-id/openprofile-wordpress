@@ -1,0 +1,75 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "openprofile/card",
+  "version": "1.0.0",
+  "title": "OpenProfile",
+  "category": "widgets",
+  "icon": "id-alt",
+  "description": "A public profile card that stays up to date.",
+  "keywords": [
+    "author",
+    "contact",
+    "team"
+  ],
+  "textdomain": "openprofile-cards",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "attributes": {
+    "source": {
+      "type": "string",
+      "default": ""
+    },
+    "useAuthor": {
+      "type": "boolean",
+      "default": false
+    },
+    "theme": {
+      "type": "string",
+      "default": "original"
+    },
+    "photo": {
+      "type": "boolean",
+      "default": true
+    },
+    "role": {
+      "type": "boolean",
+      "default": true
+    },
+    "location": {
+      "type": "boolean",
+      "default": true
+    },
+    "bio": {
+      "type": "boolean",
+      "default": true
+    },
+    "links": {
+      "type": "boolean",
+      "default": false
+    },
+    "profileLink": {
+      "type": "boolean",
+      "default": false
+    },
+    "vcard": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true
+    }
+  },
+  "editorScript": "opcards-editor",
+  "style": "opcards-card",
+  "editorStyle": "opcards-editor"
+}

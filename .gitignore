@@ -1,0 +1,15 @@
+/dist/
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+.DS_Store
+.env
+.env.*
+*.zip
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+wp-config.php
+auth.json

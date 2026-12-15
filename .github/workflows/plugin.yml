@@ -1,0 +1,65 @@
+name: Check and package OpenProfile Cards
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        php: ['7.4', '8.4']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Check PHP, profile references and editor scripts
+        run: |
+          git ls-files -z '*.php' | xargs -0 -n1 php -l
+          php tests/references.php
+          node --check openprofile-cards/block/editor.js
+          node --check openprofile-cards/includes/settings.js
+      - name: Build the plugin ZIP
+        run: bash bin/package.sh
+      - name: Save the installable ZIP
+        if: matrix.php == '8.4'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: dist/openprofile-cards-*.zip
+          archive: false
+          if-no-files-found: error
+          retention-days: 14
+
+  attach:
+    if: github.event_name == 'release'
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify the release tag and build the plugin
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: bash bin/package.sh "$TAG"
+      - name: Attach the ZIP to the existing GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" dist/openprofile-cards-*.zip --repo "$GITHUB_REPOSITORY"
